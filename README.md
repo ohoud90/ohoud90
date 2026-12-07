@@ -1,16 +1,25 @@
-## Hi there 👋
+# Ohoud Y. Abdullah AlGhamdi
 
-<!--
-**ohoud90/ohoud90** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst | Business Intelligence and KPI Specialist**
 
-Here are some ideas to get you started:
+I turn operational and financial data into clear dashboards and KPI reports that support management decisions, and I document workflows so that teams can reuse them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+
+Power BI (DAX) · Excel (Power Query, PivotTables) · Tableau · Looker Studio · Python · Google Apps Script
+
+## Selected work
+
+**Retail Sales Performance** (Power BI): DAX measures for monthly comparisons and MTD, QTD, and YTD totals.
+
+**International Sales** (Power BI): target attainment, Key Influencers, and Decomposition Tree analysis.
+
+**Superstore Sales** (Tableau): sales, profit, and returns by segment, shipping mode, and subcategory.
+
+**Sales Performance** (Looker Studio): KPI cards, time trends, city maps, and interactive filters.
+
+**Open Data Quality Assessment** (Python): prototypes that detect missing and duplicate values.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/ohoud-alghamdi-3a508575)
