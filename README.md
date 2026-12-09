@@ -22,4 +22,4 @@ Power BI (DAX) · Excel (Power Query, PivotTables) · Tableau · Looker Studio �
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ohoud-alghamdi-3a508575)
+[LinkedIn](https://www.linkedin.com/in/ohoud-y-alghamdi-3a508575)
